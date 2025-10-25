@@ -1,0 +1,14 @@
+.arrow {
+    display: inline-block;
+    transform: rotate(0deg); /* start not rotated for closed FAQs */
+    transition: transform 0.5s;
+}
+
+/* rotated arrow for open FAQ */
+.arrow.open {
+    transform: rotate(180deg);
+}
+
+.faq-body{
+    display: none;
+}
